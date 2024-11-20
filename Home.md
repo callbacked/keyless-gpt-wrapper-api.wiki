@@ -1,1 +1,1 @@
-Welcome to the keyless-gpt-wrapper-api wiki!
+This is the Wiki where you will find how to set up the API either on your machine locally or through Docker. Additionally, if you want to use the optional speech generation endpoints, you will see instructions and voice codes here too.
